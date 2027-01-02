@@ -1,0 +1,7 @@
+    LOAD A
+        MULT B
+        OUTPUT
+        HALT
+
+A,      DEC -6
+B,      DEC -5

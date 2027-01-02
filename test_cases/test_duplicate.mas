@@ -1,0 +1,6 @@
+  LOAD A
+        OUTPUT
+        HALT
+
+A,      DEC 10
+A,      DEC 20

@@ -1,0 +1,7 @@
+   LOAD A
+        DIV B
+        OUTPUT
+        HALT
+
+A,      DEC 10
+B,      DEC 0

@@ -1,0 +1,6 @@
+  LOAD A
+        XYZ A
+        OUTPUT
+        HALT
+
+A,      DEC 10

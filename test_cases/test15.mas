@@ -1,0 +1,8 @@
+ Load A
+        Output
+        Halt
+        Load B
+        Output
+
+A,      Dec 25
+B,      Dec 100

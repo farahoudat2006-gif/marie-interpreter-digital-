@@ -1,0 +1,14 @@
+    INPUT
+        STORE A
+        INPUT
+        SUBT A
+        OUTPUT
+        INPUT
+        MULT A
+        OUTPUT
+        INPUT
+        DIV A
+        OUTPUT
+        HALT
+
+A,      DEC 0

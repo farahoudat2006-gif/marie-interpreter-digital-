@@ -1,0 +1,26 @@
+ LOAD NEG
+        SKIPCOND 000
+        JUMP CHECK_ZERO
+        LOAD A
+        OUTPUT
+
+CHECK_ZERO, LOAD ZERO
+        SKIPCOND 400
+        JUMP CHECK_POSITIVE
+        LOAD B
+        OUTPUT
+
+CHECK_POSITIVE, LOAD POS
+        SKIPCOND 800
+        JUMP END
+        LOAD C
+        OUTPUT
+
+END,    HALT
+
+NEG,    DEC -5
+ZERO,   DEC 0
+POS,    DEC 5
+A,      DEC 100
+B,      DEC 200
+C,      DEC 300

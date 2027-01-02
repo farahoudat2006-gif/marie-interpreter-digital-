@@ -1,0 +1,7 @@
+    LOAD A
+        ADD B
+        OUTPUT
+        HALT
+
+A,      DEC 32767
+B,      DEC 1

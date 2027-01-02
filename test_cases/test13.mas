@@ -1,0 +1,14 @@
+Load A
+        Skipcond 400
+        Jump NotZero
+        Load B
+        Output
+        Halt
+
+NotZero, Load C
+        Output
+        Halt
+
+A,      Dec 0
+B,      Dec 100
+C,      Dec 200

@@ -1,0 +1,15 @@
+  LOAD A
+        SKIPCOND 400
+        JUMP NOT_ZERO
+
+        LOAD B
+        OUTPUT
+        HALT
+
+NOT_ZERO, LOAD C
+        OUTPUT
+        HALT
+
+A,       DEC 0
+B,       DEC 100
+C,       DEC 200

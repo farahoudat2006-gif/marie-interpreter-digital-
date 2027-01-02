@@ -1,0 +1,19 @@
+  LOAD A
+        AND B
+        OUTPUT
+
+        LOAD A
+        OR B
+        OUTPUT
+
+        LOAD A
+        NOT
+        OUTPUT
+
+        CLEAR
+        OUTPUT
+
+        HALT
+
+A,      DEC 12
+B,      DEC 10
